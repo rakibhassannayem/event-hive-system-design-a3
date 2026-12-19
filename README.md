@@ -56,7 +56,6 @@ EventHive is an event ticketing and booking database schema designed for Postgre
 
 ## ERD
 
-- **Diagram:** `![EventHive ERD](./erd.png)`
 - **Viewable Link:** [DrawSQL ERD Link](https://drawsql.app/teams/nayem23/diagrams/eventhive-a3)
 
 ## Query Explanations
